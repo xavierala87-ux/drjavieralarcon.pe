@@ -1,6 +1,6 @@
 R='#ec5398';M='#c33f91';G='#e2a548';PL='#4a1d3f';C='#fff3e6';W='#fff'
-def wrap(svg,l=650,t=280,w=360,h=470):
-    return f'<div style="position:absolute;left:{l}px;top:{t}px;width:{w}px;height:{h}px;border-radius:{w//2}px {w//2}px 36px 36px;overflow:hidden;box-shadow:0 24px 50px rgba(120,40,60,.22);border:10px solid #fff;background:linear-gradient(160deg,#ffe9dc,#f8c9c9)"><svg viewBox="0 0 340 450" width="100%" height="100%">{svg}</svg></div>'
+def wrap(svg,l=600,t=230,w=440,h=540):
+    return f'<div style="position:absolute;left:{l}px;top:{t}px;width:{w}px;height:{h}px;filter:drop-shadow(0 18px 30px rgba(120,40,60,.18))"><svg viewBox="40 60 270 330" width="100%" height="100%">{svg}</svg></div>'
 phone=f'''<circle cx="70" cy="90" r="10" fill="{G}" opacity=".7"/><circle cx="280" cy="120" r="7" fill="{W}"/>
 <rect x="95" y="80" width="150" height="290" rx="26" fill="{PL}"/><rect x="105" y="98" width="130" height="254" rx="16" fill="{W}"/>
 <rect x="120" y="118" width="100" height="14" rx="7" fill="{R}"/>
