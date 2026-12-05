@@ -84,7 +84,7 @@ for n,it in enumerate(ITS,1):
 <h2 class=serif style="font-size:{ts}px;line-height:1.08;color:#4a1d3f;margin:18px 0 30px">{html.escape(tt)}</h2>
 <p style="font-size:24px;font-weight:800;color:#9a5a2a;text-transform:uppercase;letter-spacing:.05em">Conclusión de los autores</p>
 <p style="font-size:{fs}px;line-height:1.42;margin-top:12px;font-weight:600">{html.escape(concl)}</p>
-<p style="margin-top:auto;font-size:26px;opacity:.75;line-height:1.35">{html.escape(first(it['cita']))} {html.escape(journal(it['cita']))}</p></div>
-<div style="position:absolute;left:70px;right:70px;bottom:50px;display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:700"><span>Dr. Javier Alarcón Gutiérrez</span><span style="color:#b8326f">Resumen completo en drjavieralarcon.pe</span></div><div class=band></div>''',WARM)
+<p style="margin-top:auto;font-size:28px;font-weight:800;color:#b8326f;line-height:1.35">Resumen completo, resultados y fuente en drjavieralarcon.pe › Para colegas</p></div>
+<div style="position:absolute;left:70px;right:70px;bottom:50px;display:flex;justify-content:space-between;align-items:center;font-size:26px;font-weight:700"><span>Dr. Javier Alarcón Gutiérrez</span><span style="color:#b8326f">drjavieralarcon.pe</span></div><div class=band></div>''',WARM)
 for k,v in P.items(): pathlib.Path(f'{k}.html').write_text(v)
 print(' '.join(k for k in P if k.startswith('estudio')))
