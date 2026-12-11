@@ -9,6 +9,6 @@ eco=f'''<circle cx="70" cy="100" r="10" fill="{G}" opacity=".7"/><circle cx="285
 <path d="M245 330 q20 -40 0 -70" stroke="{M}" stroke-width="6" fill="none" stroke-linecap="round"/>
 <rect x="232" y="318" width="30" height="58" rx="14" fill="{R}"/><rect x="236" y="364" width="22" height="16" rx="6" fill="{G}"/>
 <circle cx="95" cy="350" r="34" fill="{G}"/><path d="M80 350 l11 11 l20 -22" stroke="{W}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'''
-tpl('imagenes-fellows','Nuevo · Fellows y Residentes','Imágenes en Oncoginecología y Mama','Cómo hacer e informar cada estudio, y qué tan bien rinde cada uno.',
- lst(['🩻 12 guías: IOTA, ADNEX, O-RADS, IETA, FIGO, BI-RADS y más','📊 13 tablas: sensibilidad y especificidad de eco, RM, TC, PET-TC y mamografía','🔗 Cada una con su fuente original (PMID)'],1,27),True,66,830,ill=eco)
+tpl('imagenes-fellows','Nuevo · Fellows y Residentes','Imágenes en Ginecología, Obstetricia y Mama','Cómo hacer e informar cada estudio, y qué tan bien rinde cada uno.',
+ lst(['🩻 23 guías: IOTA, O-RADS, IETA, MUSA, IDEA, ISUOG, BI-RADS y más','📊 24 tablas de sensibilidad y especificidad: de la masa anexial al acretismo','🔗 Oncoginecología, Mama, Ginecología y Obstetricia, con su fuente'],1,26),True,60,840,ill=eco)
 import pathlib;pathlib.Path('imagenes-fellows.html').write_text(P['imagenes-fellows'])
