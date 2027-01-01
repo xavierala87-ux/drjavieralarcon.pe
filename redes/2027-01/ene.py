@@ -16,7 +16,7 @@ tf('ene-02-campana',4,'Campaña preventiva de enero','Empiece el año con su che
 tf('ene-03-cuestionario',1,'Gratis · 3 minutos','¿Qué exámenes le tocan en 2027?','Responda unas preguntas y véalo al instante, desde su celular.',
  lst(['🤰 Embarazada: sus controles según sus semanas','🌸 No embarazada: sus exámenes preventivos por edad'],1,28),72,1000,'50% 15%')
 tf('ene-04-ecografia',3,'En mi consultorio','Ecografía en la misma consulta','La hago yo mismo, y le explico lo que vemos en el momento.',
- lst(['🌸 Ginecológica y gineco-oncológica','🎀 De mamas','🤰 Obstétrica, genética y morfológica, Doppler 3D/4D'],1,27),74,950)
+ lst(['🎀 Gineco-oncológica y Mamaria', '🌸 Ginecológica - Pélvica', '🤰 Obstétrica: genética, morfológica, Doppler Fetal, 3D/4D'],1,27),74,950)
 tf('ene-05-cirugia',7,'Antes de operarse','5 preguntas para su consulta','Llevarlas anotadas le ayuda a decidir con calma.',
  lst(['1 · ¿Por qué necesito operarme y qué pasa si espero?','2 · ¿Hay otras opciones?','3 · ¿Será por laparoscopía o cirugía abierta?','4 · ¿Cuánto dura la recuperación?','5 · ¿Qué cuidados tendré en casa?'],1,25),74,800,'50% 40%',490)
 # blog notices (drawings)
