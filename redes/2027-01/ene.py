@@ -10,7 +10,7 @@ def tf(name,foto,pill,title,sub,body,tfs=80,top=960,pos='50% 20%',ah=640):
 <p style="font-size:31px;line-height:1.35;font-weight:600">{sub}</p></div>
 <div style="position:absolute;left:70px;right:70px;top:{top}px">{body}</div>'''+foot(),WARM)
 tf('ene-01-anio-nuevo',6,'Feliz 2027','¡Gracias por su confianza!','Le deseo un año lleno de salud, junto a los suyos.',
- lst(['💛 Este año, póngase primero: un chequeo a tiempo da tranquilidad'],1,30),82,990)
+ lst(['💛 Este año, usted es primero: un chequeo a tiempo da tranquilidad'],1,30),82,990)
 tf('ene-02-campana',4,'Campaña preventiva de enero','Empiece el año con su chequeo','Para mujeres de 25 a 65 años sin control en el último año.',
  lst(['🩺 Consulta ginecológica preventiva','🔬 Papanicolaou o prueba de VPH (desde los 30)','🎀 Examen clínico de mamas'],1,28),74,950)
 tf('ene-03-cuestionario',1,'Gratis · 3 minutos','¿Qué exámenes le tocan en 2027?','Responda unas preguntas y véalo al instante, desde su celular.',
