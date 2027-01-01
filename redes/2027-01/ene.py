@@ -13,8 +13,8 @@ tf('ene-01-anio-nuevo',6,'Feliz 2027','¡Gracias por su confianza!','Le deseo un
  lst(['💛 Este año, usted es primero: un chequeo a tiempo da tranquilidad'],1,30),82,990)
 tf('ene-02-campana',4,'Campaña preventiva de enero','Empiece el año con su chequeo','Para mujeres de 25 a 65 años sin control en el último año.',
  lst(['🩺 Consulta ginecológica preventiva','🔬 Papanicolaou o prueba de VPH (desde los 30)','🎀 Examen clínico de mamas'],1,28),74,950)
-tf('ene-03-cuestionario',1,'Gratis · 3 minutos','¿Qué exámenes le tocan en 2027?','Responda unas preguntas y véalo al instante, desde su celular.',
- lst(['🤰 Embarazada: sus controles según sus semanas','🌸 No embarazada: sus exámenes preventivos por edad'],1,28),72,1000,'50% 15%')
+tf('ene-03-cuestionario',1,'Escríbame por WhatsApp','¿Qué exámenes le tocan en 2027?','Cuénteme su edad y si está embarazada, y le digo qué controles le tocan.',
+ lst(['📲 WhatsApp: 974 411 783','📋 O véalo en mi web: drjavieralarcon.pe/examenes'],1,28),72,1000,'50% 15%')
 tf('ene-04-ecografia',3,'En mi consultorio','Ecografía en la misma consulta','La hago yo mismo, y le explico lo que vemos en el momento.',
  lst(['🎀 Gineco-oncológica y Mamaria', '🌸 Ginecológica - Pélvica', '🤰 Obstétrica: genética, morfológica, Doppler Fetal, 3D/4D'],1,27),74,950)
 tf('ene-05-cirugia',7,'Antes de operarse','5 preguntas para su consulta','Llevarlas anotadas le ayuda a decidir con calma.',
